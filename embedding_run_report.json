@@ -1,0 +1,13 @@
+{
+  "backend": "sentence-transformers",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunks": 958,
+  "vectors_created_or_loaded": 958,
+  "cache_hits": 958,
+  "new_embeddings": 0,
+  "failed_batches": 0,
+  "provider_tokens": 0,
+  "estimated_provider_cost_usd": 0.0,
+  "total_time_seconds": 13.07,
+  "vector_count_matches_chunk_count": true
+}

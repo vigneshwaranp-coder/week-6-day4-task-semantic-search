@@ -1,0 +1,4 @@
+worst_query,why_it_may_be_weak,improvement_idea
+documents,The query is too broad and has no specific retrieval intent.,Specify the document type and the information required.
+search vector stuff,The wording is vague and does not identify the concept.,"Use precise concepts such as vector embeddings, cosine similarity or HNSW indexing."
+how does it work,"The query has no subject, context or expected answer.","Name the component and action, for example how Qdrant filters chunks by doc_type."

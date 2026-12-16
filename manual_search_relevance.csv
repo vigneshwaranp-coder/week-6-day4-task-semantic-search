@@ -1,0 +1,11 @@
+query,top_1_source,top_1_page,top_1_score,best_result_relevant_(Y/N)
+How do I read and process a PDF file in Python?,week6_doc_03_python_pathlib_library.pdf,52,0.5449500756570446,Review manually
+How can Word documents be opened and text extracted?,week6_doc_14_scikit-learn_working_with_text_data.pdf,1,0.4730191964369675,Review manually
+How should text files be decoded when their encoding is unknown?,week6_doc_06_python_csv_library.pdf,26,0.44889018626689825,Review manually
+How does text chunking with overlap help document retrieval?,week6_doc_14_scikit-learn_working_with_text_data.pdf,1,0.4734776404462352,Review manually
+How can sentence transformer models convert text into embedding vectors?,week6_doc_16_sentence_transformers_quickstart.pdf,1,0.6244394149678809,Review manually
+How does a vector database perform nearest neighbour search?,week6_doc_15_scikit-learn_nearest_neighbors.pdf,10,0.6159134592997261,Review manually
+What is an HNSW index and how does it improve approximate nearest neighbour search?,week6_doc_15_scikit-learn_nearest_neighbors.pdf,10,0.4836634341537849,Review manually
+How can metadata filters restrict search results to a document type?,week6_doc_14_scikit-learn_working_with_text_data.pdf,1,0.43035402885065366,Review manually
+How do I cache embedding vectors so unchanged text is not recomputed?,week6_doc_16_sentence_transformers_quickstart.pdf,15,0.3627210125690474,Review manually
+How can a search system return source documents and page references?,week6_doc_14_scikit-learn_working_with_text_data.pdf,1,0.4713751834887414,Review manually
